@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment Test</title>
+</head>
+<body>
+    <h2>Make a Payment</h2>
+    <form action="/pay" method="post">
+        <label>Amount:</label>
+        <input type="number" step="0.01" name="amount" required><br><br>
+
+        <label>Method:</label>
+        <select name="method">
+            <option value="Gopay">Gopay</option>
+            <option value="Dana">Dana</option>
+            <option value="InternetBalance">Internet Balance</option>
+        </select><br><br>
+
+        <button type="submit">Pay</button>
+    </form>
+</body>
+</html>
